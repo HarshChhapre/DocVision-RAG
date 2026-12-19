@@ -1,6 +1,12 @@
+
 # Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
+
+# IDE settings
+.idea/
+.vscode/
 
 # Jupyter
 .ipynb_checkpoints/
@@ -12,14 +18,25 @@ env/
 
 # Environment variables / API keys
 .env
+.env.*
+!.env.example
+secrets.toml
 
 # Generated project data
 data/processed_images/
 data/chroma_db_storage/
+data/patch_store/
+data/patch_embeddings/
 
 # Model / library caches
 .cache/
 huggingface_cache/
+
+# Model weights
+*.safetensors
+*.pt
+*.pth
+*.ckpt
 
 # Temporary files
 *.log
